@@ -101,9 +101,9 @@ The technical documentation specifies the production sequence, hygiene controls,
 
 - **Technical documentation:** https://zenodo.org/records/19650438
 - **DOI:** https://doi.org/10.5281/zenodo.19650438
-- **Webpage:** https://www.skoogmarine.com/skoog-tablets-protein-from-seawater-in-72-hours-no-electricity/
+- **Webpage:** https://www.skoogmarine.com/skoog-tofu-2-0/
 - **FAQ:** https://www.skoogmarine.com/faq-skoog-tablets-skoog-coastal-life-seed-protein-from-seawater-in-72-hours/
-- **Tofu 2.0:** https://www.skoogmarine.com/skoog-tablets-tofu-2-0/
+- **Tofu 2.0:**https://www.skoogmarine.com/skoog-tofu-2-0/
 - **Video:** https://youtu.be/vaUI5Wo8FeQ
 
 ---
