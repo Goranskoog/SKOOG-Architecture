@@ -124,7 +124,7 @@ Compact tablets reduce logistical requirements by bringing the production proces
 
 - Technical documentation: https://doi.org/10.5281/zenodo.24652402
 - FAQ: https://www.skoogmarine.com/faq-skoog-tablets-skoog-coastal-life-seed-protein-from-seawater-in-72-hours/
-- Video: https://youtu.be/vaUI5Wo8FeQ
+- Video: https://youtu.be/mSCh1L2POrQ?is=-Pn59fQp4ahza4O6
 
 ---
 
