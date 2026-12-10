@@ -212,6 +212,7 @@ The technical report establishes a defined industrial reference formulation and 
 - Technical documentation / DOI: https://doi.org/10.5281/zenodo.24711463
 - Official website: https://www.skoogmarine.com/skoog-tofu-2-0/
 - Industrial technical report: https://www-static.skoogmarine.com/wp-content/uploads/2026/12/SKOOG_Tofu_2_0_Industrial_EN1.pdf
+- Video: https://youtu.be/dUj4YzZaQec?is=cUe4vLxmOrFJ8qCK
 
 ---
 
