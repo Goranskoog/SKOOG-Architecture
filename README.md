@@ -1,246 +1,470 @@
+
 # SKOOG Architecture
+
 ## Open Innovations for Water, Food, Cleaner Oceans, Transport and Rescue
 
 **Water from air. Protein from seawater. Plastic designed for aggregation. Cargo powered by ocean energy. Phones that help people be found.**
 
-Developed by **Göran Skoog**, SKOOG Architecture brings together humanitarian and environmental solutions through **Skoog Open Marine Technology (SOMT)**.
+Developed by Göran Skoog, SKOOG Architecture brings together humanitarian, environmental and industrial solutions through Skoog Open Marine Technology (SOMT).
 
-The purpose is practical: develop solutions to essential problems, publish knowledge openly, and make it available for implementation and further development.
+The purpose is practical: develop technical solutions to essential global problems, publish knowledge openly, and make it available for independent development and implementation.
 
-The portfolio includes four openly documented technology solutions and a free Android rescue app:
+The portfolio includes fourteen marine, environmental and biotechnological technologies and architectural components, together with the QuakeRescue LifeLink Android application.
+
+The published technical documentation establishes operating principles, engineering specifications, material selections, reference formulations, system architectures and production processes.
 
 | Solution | Purpose |
-| --- | --- |
-| **Skoog Buoy** | Offshore freshwater production from atmospheric humidity |
-| **Skoog Tablets** | Decentralised protein production for crisis environments and food resilience |
-| **The Skoog Flocculant** | Material-integrated microplastic aggregation at the source |
-| **Skoog Harvester** | Fuel-free cargo transport using ocean wave and current energy |
-| **QuakeRescue LifeLink** | Automatic post-earthquake rescue signalling and nearby beacon scanning |
+|---|---|
+| Skoog Buoy SCSL | Offshore freshwater production from atmospheric humidity |
+| Skoog Tablets SCLS | Decentralised protein production for coastal communities and humanitarian applications |
+| SKOOG Tofu 2.0 | Industrial marine protein production with the ultimate objective of independence from agricultural cultivation |
+| Skoog Flocculant SOMPF | Material-integrated microplastic aggregation at the source |
+| Skoog Harvester | Wave-powered cargo transport without combustion fuel |
+| QuakeRescue LifeLink | Automatic post-earthquake rescue signalling and nearby beacon scanning |
 
 **Official website:** https://www.skoogmarine.com/
 
 ---
 
-## 1. Skoog Buoy
+## 1. Skoog Buoy SCSL
+
 ### Water From Air — Powered by Nature
 
-**Skoog Buoy Capillary Sweating Liana (SCSL)** is an offshore atmospheric water-generation solution that combines deep-ocean cooling with natural thermal and mechanical processes.
+Skoog Buoy Capillary Sweating Liana (SCSL) is an offshore atmospheric freshwater production solution combining deep-ocean cooling, wave-driven circulation, natural airflow and thermal energy recovery.
 
-The freshwater comes from **humidity in the air**, rather than desalination of seawater.
-
-### How it works
-
-The design integrates:
-
-- Deep-ocean cooling.
-- Wave-driven circulation.
-- Solar-assisted natural airflow.
-- A capillary condensation matrix.
-- Recovery of heat released during condensation.
-- Thermal expansion and hydrostatic pressure for water delivery.
-
-The core water-production and delivery process operates by mechanical and thermal principles, without grid electricity or electrically driven pumps. It produces no desalination brine and requires no desalination membranes.
-
-### Scale and applications
-
-The published design covers smaller installations through to industrial units, with a calculated peak output of **up to 500,000 litres per day** for a large configuration under favourable conditions.
-
-Applications include coastal water supply, island communities, humanitarian infrastructure and regions facing freshwater scarcity.
-
-Durable marine materials, integrated construction and reduced maintenance requirements support a target service life of **40–50 years**.
-
-### Documentation and media
-
-- **Technical documentation / DOI:** https://doi.org/10.5281/zenodo.18483339
-- **Webpage:** https://www.skoogmarine.com/skoog-buoy-scsl-water-from-air-zero-electricity-zero-brine/
-- **FAQ:** https://www.skoogmarine.com/faq/
-- **Proof of concept:** https://www.skoogmarine.com/proof-of-concept/
-- **Video:** https://youtu.be/bQKPSTtkf7g
-
----
-
-## 2. Skoog Tablets
-### Three Tablets — Protein Where It Is Needed
-
-**Skoog Coastal Life-Seed (SCLS)** is a decentralised protein-production solution for environments where conventional food supply chains are disrupted or unavailable.
-
-It combines seawater, sunlight and a staged tablet system for production of protein-rich biomass in approximately **72 hours**, without dependence on an electricity grid.
-
-The tablets initiate and support a controlled biological process; they are not eaten directly.
-
-### Three stages
-
-Shape coding makes the sequence recognisable across languages:
-
-| Stage | Tablet | Purpose |
-| --- | --- | --- |
-| Day 1 | Round — **START-SEED** | Establish the production culture and initial conditions |
-| Day 2 | Square — **GROWTH-SEED** | Supply nutrients to support biomass growth |
-| Day 3 | Triangle — **FINISH-SEED** | Initiate the finishing and aggregation stage |
-
-### Food where it is needed
-
-The primary purpose is local protein production for:
-
-- Disaster-affected coastal communities.
-- Emergency aid and preparedness.
-- Remote areas with limited infrastructure.
-- Situations where transporting conventional food is difficult.
-
-Compact tablets reduce the logistical burden by bringing the production process to the people who need it. Seawater is added locally instead of transporting heavy, water-rich food products.
-
-### Tofu 2.0
-
-**Tofu 2.0** extends the same solution to slaughter-free protein production without soybean cultivation.
-
-It connects emergency food resilience with decentralised food production, reducing dependence on agricultural land, freshwater-intensive crops and refrigerated distribution of the tablets.
-
-The technical documentation specifies the production sequence, hygiene controls, finishing process and required food-safety validation.
-
-### Documentation and media
-
-- **Technical documentation:** https://zenodo.org/records/19650438
-- **DOI:** https://doi.org/10.5281/zenodo.19650438
-- **Webpage:** https://www.skoogmarine.com/skoog-tofu-2-0/
-- **FAQ:** https://www.skoogmarine.com/faq-skoog-tablets-skoog-coastal-life-seed-protein-from-seawater-in-72-hours/
-- **Tofu 2.0:**https://www.skoogmarine.com/skoog-tofu-2-0/
-- **Video:** https://youtu.be/vaUI5Wo8FeQ
-
----
-
-## 3. The Skoog Flocculant
-### Addressing Microplastics at the Source
-
-**The Skoog Flocculant**, also documented as **Skoog Open Marine Proactive Flocculant (SOMPF)**, is a material-integrated solution for reducing microplastic dispersal.
-
-It gives plastic an additional function during manufacturing: when fragments enter seawater, their treated surfaces promote aggregation into larger clusters.
-
-### Core mechanism
-
-- **Marine ionic response:** Salt ions change particle interactions and support aggregation.
-- **Polymer bridging:** Functional polymer chains help bind fragments together.
-- **Source-point action:** Aggregation begins where fragments form, before they disperse.
-- **Interaction with marine particles:** Fragments can aggregate with naturally occurring organic material and marine snow.
-
-The design targets aggregates larger than **50 µm**, with the aim of reducing the availability of very small particles for biological uptake.
-
-### Hybrid protection: surface and core
-
-Two complementary approaches extend protection through the material:
-
-| Protection | Role |
-| --- | --- |
-| **Concentrated surface treatment** | Addresses wear, abrasion and fragmentation at the product surface |
-| **Low-concentration masterbatch in the plastic core** | Provides functional material at new surfaces exposed by cracking or deeper structural damage |
-
-The surface layer addresses everyday wear. The core provides a functional reserve when larger pieces break and previously internal material becomes exposed.
-
-This concentrates most of the functional material where normal abrasion occurs while also addressing deeper fractures.
-
-### Manufacturing integration
-
-The surface treatment is integrated into the manufacturing process. The masterbatch can be incorporated into the base polymer during conventional processing.
-
-The solution is designed to preserve the plastic’s primary function while adding an aggregation response in marine environments.
-
-### Documentation and media
-
-- **Technical documentation / DOI:** https://doi.org/10.5281/zenodo.20005019
-- **Webpage:** https://www.skoogmarine.com/skoog-proactive-flocculant-stop-microplastics-at-the-source-sompf/
-- **FAQ:** https://www.skoogmarine.com/faq-skoog-flocculant/
-- **Video:** https://youtu.be/emvMLzggLIs
-
----
-
-## 4. Skoog Harvester
-### Let Ocean Energy Carry the Cargo
-
-**Skoog Harvester** is an autonomous cargo-transport solution designed to harvest energy from waves and ocean currents for propulsion without burning fuel.
-
-It applies the **S.K.O.O.G. — Skoog Kinetic Orbital Oscillating Generator** framework.
+Freshwater is obtained from atmospheric humidity rather than seawater desalination.
 
 ### How it works
 
 The architecture integrates:
 
-- Ducted, lift-optimised turbines interacting with ocean motion.
-- Conversion of harvested mechanical energy into electrical power.
-- Dedicated propulsion units.
-- A submerged, ballast-stabilised cargo arrangement.
-- Autonomous navigation and energy-aware route planning.
+- A closed hydraulic thermal liana extending into cold ocean water, typically at depths of 200–1,000 metres.
+- Wave-driven circulation.
+- Solar-assisted natural airflow.
+- A capillary condensation matrix.
+- Skoog CRCT — Capillary-Regulated Condensate Transport.
+- Recovery of heat released during condensation.
+- Thermal expansion and hydrostatic pressure for freshwater delivery.
 
-Harvested ocean energy supplies propulsion and onboard electrical functions, removing the need for combustion fuel.
+The upward and downward water columns largely balance each other, allowing wave-driven circulation to primarily overcome hydraulic resistance rather than lift an unbalanced water column through the entire depth.
 
-### Cargo transport without refuelling
+The primary production process operates through mechanical and thermal principles without electrically driven circulation pumps or powered ventilation.
 
-Skoog Harvester is designed for **non-time-sensitive cargo**, prioritising long endurance, energy availability and independence from fuel logistics.
+The system produces no desalination brine and requires no desalination membranes.
 
-Its core objectives are:
+### Production capacity
 
-- No combustion fuel.
-- No propulsion exhaust emissions.
-- No dependence on refuelling infrastructure.
-- Autonomous operation.
-- Reduced mechanical wear and maintenance.
-- Modular technologies with applications beyond the complete vessel.
+| Configuration | Condensation area | Production target |
+|---|---:|---:|
+| Compact | 100 m² | 2,400 litres/day |
+| Standard industrial | 500 m² | 12,000 litres/day |
+| Large industrial | 10,000 m² | Up to 500,000 litres/day under favourable conditions |
 
-The published engineering architecture supports simulation, prototype construction and physical testing with maritime and research partners.
+Applications include coastal water supply, island communities, humanitarian infrastructure and regions facing freshwater scarcity.
+
+Durable marine materials and integrated construction support a target service life of 40–50 years.
 
 ### Documentation and media
 
-- **Technical documentation:** https://zenodo.org/records/17552757
-- **DOI:** https://doi.org/10.5281/zenodo.17552757
-- **Webpage:** https://www.skoogmarine.com/wave-powered-cargo-ship-the-skoog-harvester-zero-fuel-zero-emissions/
-- **FAQ:** https://www.skoogmarine.com/faq-skoog-harvester-fuel-free-cargo-shipping/
-- **Video:** https://youtu.be/wuqKdMIVnyw
+- Technical documentation: https://doi.org/10.5281/zenodo.18483339
+- Website: https://www.skoogmarine.com/skoog-buoy-scsl-water-from-air-zero-electricity-zero-brine/
+- FAQ: https://www.skoogmarine.com/faq/
+- Proof of concept: https://www.skoogmarine.com/proof-of-concept/
+- Video: https://youtu.be/bQKPSTtkf7g
 
 ---
 
-## 5. QuakeRescue LifeLink
-### Trapped or Injured. Can’t Shout. Your Phone Can.
+## 2. Skoog Tablets SCLS
 
-**QuakeRescue LifeLink — AutomaticPulse** is a free Android app that adds automatic rescue signalling after an earthquake.
+### Three Tablets — Protein Where It Is Needed
 
-It helps others locate people who are injured or trapped, including when they cannot reach or operate their phone.
+Skoog Coastal Life-Seed (SCLS) is a decentralised biotechnological protein-production solution for coastal communities, humanitarian applications and environments where conventional food distribution is disrupted.
 
-Alongside recent-earthquake information, the app provides sensor-based monitoring, automatic rescue activation, a siren, a Bluetooth beacon, optional emergency SMS and a built-in scanner.
+It combines prepared seawater, sunlight, a 20-litre jerrycan and three physically coded tablets containing biological cultures and nutrients.
 
-**Available on Google Play:**  
+The tablets initiate and support biomass production. They are not consumed directly.
+
+### Biological components
+
+- **Vibrio natriegens ATCC 14048** — primary bacterial protein production.
+- **Dunaliella salina CCAP 19/18** — photosynthetic activity, oxygen, lipids and beta-carotene.
+- **Tetragenococcus halophilus NBRC 12172** — lactic acid fermentation and acidification.
+
+### Three-tablet production sequence
+
+| Stage | Tablet | Function |
+|---|---|---|
+| Day 1 | Round — START-SEED | Establish the bacterial and microalgal cultures |
+| Day 2 | Square — GROWTH-SEED | Supply carbon, nitrogen, phosphorus and iron for biomass production |
+| Day 3 | Triangle — FINISH-SEED | Initiate lactic acid fermentation and biomass aggregation |
+
+The seawater is prepared to a salinity of approximately 6.0% before cultivation.
+
+The production process uses manual mixing, sunlight and ground insulation for thermal buffering, without dependence on an electricity grid.
+
+Fermentation, flocculation, separation, pressing and thermal treatment form the finishing sequence.
+
+### Production target
+
+- Approximately 40 grams of dry biomass per 20-litre batch.
+- Approximately 20–22 grams of protein.
+- Approximately 72 hours from the first tablet to harvest.
+
+### Humanitarian applications
+
+- Disaster-affected coastal communities.
+- Emergency aid and preparedness.
+- Remote areas with limited infrastructure.
+- Decentralised nutritional supplementation.
+- Local production where conventional food transportation is difficult.
+
+Compact tablets reduce logistical requirements by bringing the production process to the people who need it. Seawater is added locally.
+
+### Documentation and media
+
+- Technical documentation: https://doi.org/10.5281/zenodo.24652402
+- FAQ: https://www.skoogmarine.com/faq-skoog-tablets-skoog-coastal-life-seed-protein-from-seawater-in-72-hours/
+- Video: https://youtu.be/vaUI5Wo8FeQ
+
+---
+
+## 3. SKOOG Tofu 2.0
+
+### A New Paradigm in Food Production
+
+**Protein production without agricultural land — the ultimate objective.**
+
+No fertile soil. No agricultural irrigation. No seasonal harvesting.
+
+SKOOG Tofu 2.0 is an industrial marine biomass production architecture developed from the biological principles underlying Skoog Coastal Life-Seed.
+
+It represents a shift from agricultural cultivation and seasonal harvesting towards controlled, year-round industrial marine biotechnology.
+
+### Biological architecture
+
+The system integrates three specified microorganisms:
+
+- **Vibrio natriegens ATCC 14048 / DSM 759** — primary bacterial protein production.
+- **Dunaliella salina CCAP 19/18** — photosynthetic biomass, lipids and beta-carotene.
+- **Tetragenococcus halophilus NBRC 12172** — controlled lactic acid fermentation.
+
+Natural seawater provides the primary cultivation medium.
+
+The bacterial and microalgal cultures are grown separately under independently controlled conditions. Each culture is harvested, concentrated and purified separately before the biomass is combined for fermentation.
+
+### Industrial production architecture
+
+- Separate bacterial and microalgal cultivation.
+- Controlled nutrient delivery and aeration.
+- Internal carbon dioxide recovery.
+- Heat recovery and thermal management.
+- Gravity-assisted transfer.
+- Independently scalable cultivation modules.
+- Separate biomass harvesting and purification.
+- Controlled blending and lactic acid fermentation.
+- Final pressing and thermal treatment.
+
+### Industrial reference capacity
+
+| Production parameter | Reference value |
+|---|---:|
+| Bacterial dry biomass | 900 kg |
+| Microalgal dry biomass | 100 kg |
+| Combined dry biomass | 1,000 kg |
+| Recovery after purification | 80% |
+| Recovered dry biomass | 800 kg |
+| Moist protein base at 30% dry matter | Approximately 2,667 kg |
+| Protein content, dry basis | 50–55% |
+| Protein per 100 g of moist product | 15–16.5 g |
+| Production-cycle target | Approximately 72 hours |
+
+Microalgal cultivation capacity is independently dimensioned and scheduled to supply the required biomass throughout the production calendar.
+
+### Agricultural independence
+
+The industrial reference formulation uses glucose syrup as the principal bacterial carbon source.
+
+Alternative carbon sources, including acetate derived from suitable waste streams, provide a pathway towards complete independence from agricultural cultivation, including upstream feedstock production.
+
+### One base. Many food cultures.
+
+SKOOG Tofu 2.0 provides a versatile protein-rich food-production platform rather than a single finished consumer product.
+
+Industrial facilities supply a moist protein base. Regional producers and local kitchens determine its flavour, seasoning, texture, physical form and culinary applications.
+
+The same protein base can be adapted to different culinary traditions worldwide.
+
+### Environmental and industrial advantages
+
+- Protein production without livestock or slaughter.
+- No agricultural soil required at the cultivation site.
+- No agricultural irrigation at the cultivation site.
+- Year-round production scheduling.
+- Independence from seasonal crop harvesting at the production site.
+- Scalable industrial production in coastal regions.
+- Opportunities to reduce agricultural land use and support biodiversity.
+- A pathway towards complete independence from agricultural feedstocks.
+
+The technical report establishes a defined industrial reference formulation and production architecture for independent development and industrial implementation.
+
+### Documentation
+
+- Official website: https://www.skoogmarine.com/skoog-tofu-2-0/
+- Industrial technical report: https://www-static.skoogmarine.com/wp-content/uploads/2026/12/SKOOG_Tofu_2_0_Industrial_EN1.pdf
+
+---
+
+
+## 4. Skoog Proactive Flocculant SOMPF
+
+### Addressing Microplastics at the Source
+
+Skoog Open Marine Proactive Flocculant (SOMPF) incorporates a microplastic-control function into plastic during manufacturing.
+
+Instead of collecting widely dispersed microplastics, the architecture addresses fragmentation at its source, encouraging particles to aggregate while they are still close together.
+
+### Material and response mechanism
+
+Surface-anchored amphiphilic block copolymers provide the functional material.
+
+The published reference formulation specifies polyethylene-block-poly(acrylic acid), PE-b-PAA.
+
+The hydrophobic polymer segments support attachment to the plastic, while the hydrophilic segments respond to the surrounding water chemistry.
+
+The aggregation mechanism combines:
+
+- Ionic-strength-dependent charge screening.
+- Polymer bridging between particles.
+- Interaction with naturally occurring biological material and marine biofilms.
+
+The design targets aggregates larger than approximately 50 micrometres, with the objective of reducing the availability of very small particles for biological uptake.
+
+### Hybrid material protection
+
+| Protection | Function |
+|---|---|
+| Concentrated surface treatment | Addresses abrasion, weathering and surface fragmentation |
+| Low-concentration masterbatch | Provides functional material at newly exposed surfaces following structural damage |
+
+The combination addresses both gradual surface wear and structural breakage.
+
+SOMPF is designed for different types of plastic, including products with different thicknesses and geometries.
+
+### Manufacturing integration
+
+The documented manufacturing process includes an electrostatically assisted spray tunnel following moulding or extrusion.
+
+Indicative processing parameters:
+
+- Temperature: 60–120°C.
+- Treatment time: 3–10 seconds.
+- Functional surface zone: approximately 1–10 micrometres.
+
+The masterbatch is incorporated into the polymer material during manufacturing.
+
+The architecture adds an environmental response while retaining the plastic's primary function.
+
+Aggregation addresses particle dispersal rather than eliminating the plastic material itself.
+
+### Documentation and media
+
+- Technical documentation: https://doi.org/10.5281/zenodo.24567110
+- Website: https://www.skoogmarine.com/skoog-proactive-flocculant-stop-microplastics-at-the-source-sompf/
+- FAQ: https://www.skoogmarine.com/faq-skoog-flocculant/
+- Video: https://youtu.be/emvMLzggLIs
+
+---
+
+## 5. Skoog Harvester AWEV
+
+### Let Ocean Energy Carry the Cargo
+
+Skoog Harvester is an autonomous wave-energy cargo vessel designed to convert the orbital motion of ocean waves into electrical energy for propulsion and storage.
+
+It applies the S.K.O.O.G. — Skoog Kinetic Orbital Oscillating Generator architecture.
+
+### How it works
+
+The wave-permeable hull contains internal channels that direct wave-induced water movement through energy-conversion turbines.
+
+The architecture integrates:
+
+- Internal wave-energy conversion channels.
+- Lift-optimised turbines.
+- Electrical generation and energy storage.
+- Dedicated steerable propulsion units.
+- A submerged cargo module.
+- Autonomous navigation and energy-aware route planning.
+
+The cargo module is suspended approximately ten metres below the surface, providing cargo capacity, ballast and lateral hydrodynamic resistance.
+
+### Vessel design targets
+
+| Parameter | Reference configuration |
+|---|---:|
+| Turbines | Approximately 25 |
+| Turbine diameter | Approximately 10 metres |
+| Net electrical output | Approximately 1.9–3.0 MW |
+| Cargo capacity | Approximately 20,000 DWT |
+| Operating speed | Approximately 9–10 knots |
+
+The vessel architecture prioritises useful cargo movement, energy availability and independence from combustion fuel.
+
+### Cargo transport without refuelling
+
+- No combustion fuel for propulsion.
+- No propulsion exhaust emissions from fuel combustion.
+- Independence from conventional refuelling infrastructure.
+- Autonomous operation.
+- Energy-aware navigation.
+- Modular technologies with applications beyond the complete vessel.
+
+The Harvester architecture accommodates different turbine implementations within its energy-conversion channels.
+
+### Documentation and media
+
+- Technical documentation: https://doi.org/10.5281/zenodo.17552757
+- Website: https://www.skoogmarine.com/wave-powered-cargo-ship-the-skoog-harvester-zero-fuel-zero-emissions/
+- FAQ: https://www.skoogmarine.com/faq-skoog-harvester-fuel-free-cargo-shipping/
+- Video: https://youtu.be/wuqKdMIVnyw
+
+---
+
+## 6. Marine Engineering Technologies and Architectural Components
+
+The SKOOG portfolio includes independently developable engineering technologies with applications extending beyond the primary systems.
+
+### SAFA — Skoog Aerofoil Filter Accelerator
+
+A passive airflow-conditioning module developed for the Skoog Buoy.
+
+An aerofoil-shaped flow path, bypass stream and downstream flow guidance create pressure differences and an ejector-like effect that assists airflow through the condensation matrix.
+
+SAFA operates within the natural airflow generated by the system's thermal and pressure gradients, without a separate electric fan.
+
+### S.K.O.O.G. — Skoog Kinetic Orbital Oscillating Generator
+
+The overarching wave-energy propulsion architecture.
+
+Internal energy-conversion channels capture wave-induced orbital water motion and convert it into electrical energy for propulsion and storage.
+
+### LFAS — Lift-Force-Optimized Archimedes Screw
+
+A turbine geometry combining the Archimedes screw principle with hydrodynamic lift.
+
+Aerofoil-profiled blades and continuous radial twist utilise lift along the turbine axis. The geometry is designed to produce positive torque during both directions of oscillatory flow.
+
+### DALAS — Dynamically Adaptive Lift-Force Archimedes System
+
+Combines rotational energy extraction with controlled linear displacement.
+
+The turbine is mounted on low-friction rails and coupled to a linear permanent magnet generator.
+
+The arrangement distributes strong wave impulses over a controlled displacement, reduces peak mechanical loads and extracts energy from both rotational and linear movement.
+
+### Skoog Tacking Principle
+
+Coordinates vessel orientation and propulsion to maintain favourable alignment between the energy-conversion channels and the wave field while progressing towards the destination.
+
+Independently steerable propulsion units and the submerged cargo module support this navigation architecture.
+
+### Azimuth-DALAS Propulsion
+
+Steerable ducted propulsion units based on the associated lift-force geometry.
+
+The architecture combines directional thrust, manoeuvring and coordinated control of vessel heading and track without conventional rudders.
+
+Its applications include low-speed marine propulsion and underwater-noise reduction.
+
+### PHST — Passive Hydrostatic Stabilization
+
+A two-stage hydraulic stabilisation architecture for maintaining rotor–stator alignment under movement and dynamic loading.
+
+Fluid-coupled hydraulic chambers provide coarse isolation and finer positional correction.
+
+The mechanism supports controlled rotor–stator spacing without actively controlled magnetic bearings.
+
+### RDG — Wall-Integrated Shaftless Drive
+
+An electrical generation architecture integrating electromagnetic components into the outer circumference of the turbine and channel wall.
+
+Energy is transferred through the rotor ring rather than a conventional central generator shaft and gearbox.
+
+RDG combines direct electrical generation, reduced central obstruction and compact integration with the duct.
+
+PHST provides the associated passive mechanical alignment.
+
+### IAKKS — Integrated Active Ceramic Composite Coating System
+
+A marine coating architecture combining ceramic wear resistance, electrically active antifouling and structural reinforcement.
+
+The formulation incorporates ceramic particles, including TiO₂ and Al₂O₃, within an epoxy or polyurethane matrix.
+
+An embedded conductive mesh provides mechanical reinforcement and electrical activation intended to discourage biological attachment.
+
+Applications include turbine channels, submerged structures and marine surfaces exposed to abrasion, cavitation, sand, ice and biological fouling.
+
+### Documentation
+
+- Marine engineering architecture: https://doi.org/10.5281/zenodo.17552757
+- Complete technology portfolio: https://www.skoogmarine.com/
+
+---
+
+
+## 7. QuakeRescue LifeLink — AutomaticPulse
+
+### Trapped or Injured. Can't Shout. Your Phone Can.
+
+QuakeRescue LifeLink is a developed, tested and publicly available free Android rescue application.
+
+It automatically activates rescue signalling when earthquake detection criteria are met and the user does not respond to the safety countdown.
+
+The application helps others locate people who are injured, trapped or unconscious, including when they cannot reach or operate their phones.
+
+**Available on Google Play:**
+
 https://play.google.com/store/apps/details?id=com.skoogmarine.lifelink
 
-### Two automatic activation routes
+### Automatic activation
 
-When monitoring is enabled:
+When monitoring is enabled, the application analyses motion locally using the phone's sensors.
 
-1. **Phone sensors:** Low-power monitoring analyses motion for earthquake-like patterns.
-2. **Official earthquake information:** Relevant events reported by **USGS, EMSC or JMA** trigger the same safety countdown when the app’s location, magnitude and distance criteria are met.
+The detection sequence evaluates earthquake-like movement and filters everyday human activity, phone handling and vehicle movement.
 
-Sensor-based monitoring works without internet, in any country. The official-data route uses internet access and location information.
+When internet access is available, relevant earthquake information from USGS, EMSC and JMA provides an additional activation route.
 
 ### Five-minute safety countdown
 
-When activation criteria are met, a **five-minute countdown** starts.
+When activation criteria are met:
 
 - **I AM SAFE:** Cancel the countdown.
-- **ACTIVATE NOW:** Start rescue mode immediately.
-- **No response:** Rescue mode starts automatically when the countdown reaches zero.
+- **ACTIVATE NOW:** Start Rescue Mode immediately.
+- **No response:** Rescue Mode activates automatically when the countdown reaches zero.
 
-The countdown provides time to cancel an unwanted activation without rushing.
-
-Rescue mode can also be activated manually using **I NEED HELP** in other situations where assistance is needed.
+Manual rescue activation is also available.
 
 ### Multiple ways to be found
 
-- **SOS Quake Bluetooth Low Energy beacon:** Identifies the phone as a rescue signal.
-- **Battery-adaptive, multi-frequency siren:** Provides an audible signal, with intervals adjusted to conserve power.
-- **Optional emergency SMS:** Sends available location information and a matching rescue-event identifier to configured emergency contacts.
-- **Rescue-event ID:** Connects an SMS with its corresponding Bluetooth beacon and helps distinguish multiple signals.
+**SOS Quake Bluetooth Low Energy beacon**
 
-The rescue system has a **96-hour design objective**, with operating time depending on the phone, battery and conditions.
+The phone broadcasts a rescue signal with a short event identifier, allowing nearby searchers to distinguish individual rescue activations.
+
+**Battery-adaptive siren**
+
+An audible rescue signal operates with intervals adjusted according to battery level.
+
+**Optional emergency SMS**
+
+When configured and enabled, an emergency SMS sends available location information and the matching rescue-event identifier to selected emergency contacts.
+
+SMS is disabled by default.
+
+The rescue system has a 96-hour operating-time design objective, with actual duration depending on the device, battery and operating conditions.
 
 ### You can also help others
 
-The built-in scanner detects nearby Bluetooth Low Energy signals and groups **SOS Quake** beacons separately from other devices.
+The built-in scanner detects nearby Bluetooth Low Energy signals and identifies SOS Quake rescue beacons.
 
 It displays:
 
@@ -249,70 +473,88 @@ It displays:
 - Whether the signal is strengthening, stable or weakening.
 - Available beacon identification.
 
-These changes help searchers judge whether they may be moving closer to or farther from a beacon.
+Signal-strength guidance helps searchers move towards a transmitting phone.
 
-People using iPhones or other phones with BLE-scanning apps, and rescue teams using professional BLE scanners, can also search for **SOS Quake**.
+Ordinary phones with BLE scanning software and professional rescue-team scanners can also receive SOS Quake signals.
 
 ### Off-grid operation
 
-The core rescue functions operate without cell towers or an internet connection:
+The core rescue functions operate without cellular networks or internet access:
 
-- Sensor-based motion analysis.
+- Local sensor-based motion analysis.
+- Automatic safety countdown.
 - Bluetooth rescue signalling.
 - Audible rescue siren.
 - Nearby BLE scanning.
 
-Optional SMS uses mobile service. Online earthquake information uses internet access.
+Optional SMS requires mobile service. Online earthquake information requires internet access.
 
 ### Development and testing
 
-The algorithm has been evaluated using authentic earthquake recordings and extensive logged tests against everyday movements, including walking, running, stairs, vehicle travel, exercise equipment and dropped phones.
+The published technical report documents more than 830 tests covering:
 
-An isolated verification function uses real earthquake recordings to demonstrate the analysis response without activating the actual siren, beacon or emergency SMS.
+- Authentic three-axis recordings from real earthquakes.
+- Everyday phone handling.
+- Walking, running and stairs.
+- Vehicle movement.
+- Deliberately provoked motion.
+- Countdown and automatic rescue activation.
+- Bluetooth transmission and scanning.
+- Siren behaviour and battery adaptation.
+- Optional SMS and background operation.
+
+The primary development and long-duration test device is a Google Pixel 8 Pro.
+
+The application also includes an isolated verification function using authentic earthquake recordings without activating the actual rescue beacon, siren or emergency SMS.
 
 ### Privacy and availability
 
-- Free Android app.
+- Free Android application.
 - Android 8.0 or later.
-- Supports 29 languages.
-- Motion analysis performed locally.
+- Available in 29 languages.
+- Local motion analysis.
 - No advertising, analytics or tracking SDKs.
 - No developer-operated cloud backend for personal rescue data.
-- Optional emergency SMS, configured by the user.
+- Optional emergency SMS configured by the user.
 
-Enable monitoring and grant the required permissions before relying on automatic activation.
+Automatic activation requires enabled monitoring and the necessary device permissions.
+
+QuakeRescue LifeLink complements official warnings and professional rescue operations.
 
 ### Documentation and media
 
-- **Google Play:** https://play.google.com/store/apps/details?id=com.skoogmarine.lifelink
-- **Technical report / DOI:** https://doi.org/10.5281/zenodo.22794003
-- **Webpage:** https://www.skoogmarine.com/quakerescue-lifelink-automaticpulse/
-- **FAQ:** https://www.skoogmarine.com/faq-quakerescue-lifelink-post-earthquake-rescue-app/
-- **Privacy policy:** https://www.skoogmarine.com/privacy-policy-quakerescue-lifelink/
-- **Español:** https://www.skoogmarine.com/skoog-rescue-quakerescue-lifelink-espanol/
-- **Video:** https://youtu.be/-42wp-fMmM8
+- Google Play: https://play.google.com/store/apps/details?id=com.skoogmarine.lifelink
+- Technical report: https://doi.org/10.5281/zenodo.22794003
+- Website: https://www.skoogmarine.com/quakerescue-lifelink-automaticpulse/
+- FAQ: https://www.skoogmarine.com/faq-quakerescue-lifelink-post-earthquake-rescue-app/
+- Privacy policy: https://www.skoogmarine.com/privacy-policy-quakerescue-lifelink/
+- Español: https://www.skoogmarine.com/skoog-rescue-quakerescue-lifelink-espanol/
+- Video: https://youtu.be/-42wp-fMmM8
 
 ---
 
-## Documentation and DOI Index
+## Technical Documentation and DOI Index
 
-| Solution | DOI |
-| --- | --- |
-| Skoog Buoy | https://doi.org/10.5281/zenodo.18483339 |
-| Skoog Tablets | https://doi.org/10.5281/zenodo.19650438 |
-| The Skoog Flocculant | https://doi.org/10.5281/zenodo.20005019 |
-| Skoog Harvester | https://doi.org/10.5281/zenodo.17552757 |
+| Solution | Documentation |
+|---|---|
+| Skoog Buoy SCSL | https://doi.org/10.5281/zenodo.18483339 |
+| Skoog Tablets SCLS | https://doi.org/10.5281/zenodo.24652402 |
+| SKOOG Tofu 2.0 | https://www.skoogmarine.com/skoog-tofu-2-0/ |
+| Skoog Flocculant SOMPF | https://doi.org/10.5281/zenodo.24567110 |
+| Skoog Harvester and associated marine technologies | https://doi.org/10.5281/zenodo.17552757 |
 | QuakeRescue LifeLink | https://doi.org/10.5281/zenodo.22794003 |
 
-Full specifications, calculations, methods, validation requirements and implementation conditions are provided in the relevant technical publications.
+The technical publications provide engineering specifications, calculations, material selections, reference formulations, production processes and implementation architectures.
+
+Numerical production, vessel performance and service-life figures represent documented engineering estimates or design targets unless identified as measured results.
 
 ---
 
 ## Video Collection
 
-**TankeTid med OmTanke — för en bättre värld. Med Göran Skoog**
+### TankeTid med OmTanke — för en bättre värld. Med Göran Skoog
 
-Five films explaining the solutions and the thinking behind them:
+Presentation films explaining the technologies, their operating principles and the thinking behind them.
 
 https://www.youtube.com/playlist?list=PLor5ar4HGjyW7o-IZF2S75B1b8V_JkJ2e
 
@@ -320,54 +562,62 @@ https://www.youtube.com/playlist?list=PLor5ar4HGjyW7o-IZF2S75B1b8V_JkJ2e
 
 ## Open Knowledge, Licensing and Attribution
 
-The published marine technology designs and documentation are shared under **Creative Commons Attribution 4.0 International (CC BY 4.0)**, as specified in their respective publications.
+### Always Open Source — CC BY 4.0
 
-They are available for sharing, adaptation and commercial use with appropriate attribution.
+The published marine, environmental and biotechnological designs and technical documentation are shared under Creative Commons Attribution 4.0 International.
 
-**Licence:** https://creativecommons.org/licenses/by/4.0/
+Researchers, manufacturers, shipyards, humanitarian organisations, public authorities and other organisations may use, share and adapt the licensed material, including commercially, with appropriate attribution.
+
+Independent development and implementation are encouraged.
+
+Licence: https://creativecommons.org/licenses/by/4.0/
 
 When using or referencing the material:
 
-- Credit **Göran Skoog / SKOOG Architecture**.
-- Link to the relevant DOI and licence.
+- Credit Göran Skoog / SKOOG Architecture.
+- Link to the relevant technical publication and licence.
 - Identify the publication version used.
 - Indicate modifications.
 - Retain applicable third-party credits and licence notices.
 
+The marine designs are published without seeking patent protection for Göran Skoog's contributions.
+
 ### QuakeRescue LifeLink source-code access
 
-The app is free to download. Its technical report is openly published under CC BY 4.0.
+QuakeRescue LifeLink is free to download. Its technical documentation is openly published under CC BY 4.0.
 
-Source-code access for collaboration, research or technical evaluation is handled under individually agreed conditions. Software and third-party materials remain subject to their applicable licences.
+Controlled source-code access is available by individual agreement for qualified universities, established humanitarian and rescue organisations, and other suitable technical partners.
+
+This approach supports responsible development of safety-critical rescue software.
+
+The documentation licence does not automatically apply to the application's source code, signing keys or third-party software.
 
 ---
 
 ## Collaboration and Implementation
 
-Researchers, engineers, manufacturers, universities, humanitarian organisations, rescue teams and local implementation partners are welcome to contribute expertise.
+The solutions are published to enable independent development, practical implementation and international knowledge sharing.
 
-Areas for collaboration include:
+Researchers, engineers, manufacturers, universities, humanitarian organisations, rescue teams and local implementation partners are welcome to use the published knowledge and contribute their expertise.
 
-- Technical evaluation and independent testing.
-- Prototyping and manufacturing.
-- Materials and environmental assessment.
-- Food-production and food-safety research.
-- Maritime engineering and wave-basin testing.
-- Rescue technology and field evaluation.
-- Local adaptation and humanitarian implementation.
-- Translation, documentation and outreach.
+Göran Skoog is available for technical dialogue and knowledge exchange.
 
-The aim is to connect published knowledge with the people and organisations able to put it to use.
+**System Architect and Inventor:** Göran Skoog
 
-**Contact:** [Goran@skoogmarine.com](mailto:Goran@skoogmarine.com)  
-**Website:** https://www.skoogmarine.com/  
+**Contact:** Goran@skoogmarine.com
+
+**Website:** https://www.skoogmarine.com/
+
 **Repository:** https://github.com/Goranskoog/SKOOG-Architecture
 
 ---
 
-**Göran Skoog — SKOOG Architecture**  
-**Skoog Open Marine Technology (SOMT)**
+**Göran Skoog — SKOOG Architecture**
 
-*Water. Food. Cleaner oceans. Fuel-free transport. A better chance to be found.*
+Skoog Open Marine Technology (SOMT)
 
-*Open knowledge — for a better world.*
+Water. Food. Cleaner oceans. Fuel-free transport. A better chance to be found.
+
+**Open knowledge — for a better world.**
+
+© 2025–2026 Göran Skoog
