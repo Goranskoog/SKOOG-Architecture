@@ -184,7 +184,7 @@ Microalgal cultivation capacity is independently dimensioned and scheduled to su
 
 The industrial reference formulation uses glucose syrup as the principal bacterial carbon source.
 
-Alternative carbon sources, including acetate derived from suitable waste streams, provide a pathway towards complete independence from agricultural cultivation, including upstream feedstock production.
+Alternative carbon sources, including acetate derived from suitable waste streams and synthetically produced acetate, provide pathways towards complete independence from agricultural cultivation, including upstream feedstock production.
 
 ### One base. Many food cultures.
 
@@ -209,6 +209,7 @@ The technical report establishes a defined industrial reference formulation and 
 
 ### Documentation
 
+- Technical documentation / DOI: https://doi.org/10.5281/zenodo.24711463
 - Official website: https://www.skoogmarine.com/skoog-tofu-2-0/
 - Industrial technical report: https://www-static.skoogmarine.com/wp-content/uploads/2026/12/SKOOG_Tofu_2_0_Industrial_EN1.pdf
 
@@ -304,7 +305,7 @@ The cargo module is suspended approximately ten metres below the surface, provid
 |---|---:|
 | Turbines | Approximately 25 |
 | Turbine diameter | Approximately 10 metres |
-| Net electrical output | Approximately 1.9–3.0 MW |
+| Electrical output target | Approximately 2–3 MW |
 | Cargo capacity | Approximately 20,000 DWT |
 | Operating speed | Approximately 9–10 knots |
 
@@ -352,7 +353,7 @@ Internal energy-conversion channels capture wave-induced orbital water motion an
 
 A turbine geometry combining the Archimedes screw principle with hydrodynamic lift.
 
-Aerofoil-profiled blades and continuous radial twist utilise lift along the turbine axis. The geometry is designed to produce positive torque during both directions of oscillatory flow.
+Aerofoil-profiled blades and continuous radial twist utilise lift along the turbine axis. The geometry is designed to extract energy from both directions of oscillatory water flow.
 
 ### DALAS — Dynamically Adaptive Lift-Force Archimedes System
 
@@ -374,7 +375,7 @@ Steerable ducted propulsion units based on the associated lift-force geometry.
 
 The architecture combines directional thrust, manoeuvring and coordinated control of vessel heading and track without conventional rudders.
 
-Its applications include low-speed marine propulsion and underwater-noise reduction.
+The geometry targets improved low-speed thrust efficiency and reduced underwater noise.
 
 ### PHST — Passive Hydrostatic Stabilization
 
@@ -539,7 +540,7 @@ QuakeRescue LifeLink complements official warnings and professional rescue opera
 |---|---|
 | Skoog Buoy SCSL | https://doi.org/10.5281/zenodo.18483339 |
 | Skoog Tablets SCLS | https://doi.org/10.5281/zenodo.24652402 |
-| SKOOG Tofu 2.0 | https://www.skoogmarine.com/skoog-tofu-2-0/ |
+| SKOOG Tofu 2.0 | https://doi.org/10.5281/zenodo.24711463 |
 | Skoog Flocculant SOMPF | https://doi.org/10.5281/zenodo.24567110 |
 | Skoog Harvester and associated marine technologies | https://doi.org/10.5281/zenodo.17552757 |
 | QuakeRescue LifeLink | https://doi.org/10.5281/zenodo.22794003 |
