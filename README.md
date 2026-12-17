@@ -66,7 +66,7 @@ Durable marine materials and integrated construction support a target service li
 
 ### Documentation and media
 
-- Technical documentation: https://doi.org/10.5281/zenodo.18483339
+- Technical documentation: https://zenodo.org/records/25322818
 - Website: https://www.skoogmarine.com/skoog-buoy-scsl-water-from-air-zero-electricity-zero-brine/
 - FAQ: https://www.skoogmarine.com/faq/
 - Proof of concept: https://www.skoogmarine.com/proof-of-concept/
