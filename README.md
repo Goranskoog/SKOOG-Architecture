@@ -539,7 +539,7 @@ QuakeRescue LifeLink complements official warnings and professional rescue opera
 
 | Solution | Documentation |
 |---|---|
-| Skoog Buoy SCSL | https://doi.org/10.5281/zenodo.18483339 |
+| Skoog Buoy SCSL |https://zenodo.org/records/25322818  |
 | Skoog Tablets SCLS | https://doi.org/10.5281/zenodo.24652402 |
 | SKOOG Tofu 2.0 | https://doi.org/10.5281/zenodo.24711463 |
 | Skoog Flocculant SOMPF | https://doi.org/10.5281/zenodo.24567110 |
